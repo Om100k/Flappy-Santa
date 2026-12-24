@@ -1,0 +1,6 @@
+{
+  "name": "Sleighlight",
+  "description": "A cinematic 2D volumetric Christmas endless runner featuring layered moonlit alpine parallax, festive obstacles, dynamic aurora biomes, and procedural holiday music.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
